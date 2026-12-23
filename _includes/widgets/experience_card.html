@@ -9,13 +9,13 @@
                             <h6>Education</h6>
                             <ul class="list-unstyled mb-1">
                                 {% for item in site.data.profile.education %}
-                                <li class="media mb-1">
-                                    {% if item.logo %}<img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 18px;" class="mr-1 mt-1">{% endif %}
+                                <li class="media mb-2">
+                                    {% if item.logo %}<img src="{{ item.logo | relative_url }}" alt="" width="18" height="18" style="object-fit: contain; margin-top: 3px;" class="mr-1">{% endif %}
                                     <div class="media-body">
                                         <div>{{ item.name }}</div>
                                         <div class="small">{{ item.dept }}</div>
-                                        <div class="small d-flex">
-                                            <div>{{ item.position }}</div>
+                                        <div class="small d-flex flex-wrap">
+                                            <div class="pr-2">{{ item.position }}</div>
                                             <div class="mt-auto ml-auto no-break"><em>{{ item.date }}</em></div>
                                         </div>
                                     </div>
@@ -29,16 +29,16 @@
                     {% if site.data.profile.experience %}
                     <div class="col-lg-6">
                         <div class="mx-2 my-1">
-                            <h6>Experience</h6>
+                            <h6>Research Experience</h6>
                             <ul class="list-unstyled mb-1">
                                 {% for item in site.data.profile.experience %}
                                 <li class="media mb-1">
-                                    {% if item.logo %}<img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" style="width: 18px;" class="mr-1 mt-1">{% endif %}
+                                    {% if item.logo %}<img src="{{ item.logo | relative_url }}" alt="" width="18" height="18" style="object-fit: contain; margin-top: 3px;" class="mr-1">{% endif %}
                                     <div class="media-body">
                                         <div>{{ item.name }}</div>
                                         <div class="small">{{ item.dept }}</div>
-                                        <div class="small d-flex">
-                                            <div>{{ item.position }}</div>
+                                        <div class="small d-flex flex-wrap">
+                                            <div class="pr-2">{{ item.position }}</div>
                                             <div class="mt-auto ml-auto no-break"><em>{{ item.date }}</em></div>
                                         </div>
                                     </div>
@@ -50,7 +50,7 @@
                     {% endif %}
 
                     {% if site.data.profile.awards %}
-                    <div class="col-lg-6">
+                    <div class="col-12 mt-3">
                         <div class="mx-2 my-1">
                             <h6>Honors & Awards</h6>
                             <ul class="list small pl-3 mb-1">

@@ -51,6 +51,6 @@ exclude:
   - blog.html
   - showcase.html
   - _posts
-  - _publications
+  - "_publications/*/*-pub-example-*.md"
   - _news
   - _showcase

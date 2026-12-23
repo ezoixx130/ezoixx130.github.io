@@ -3,7 +3,7 @@ secondary_name: ""
 navbar_name: "Han Zhang"
 
 positions:
-  - name: Research Associate
+  - name: PhD Student
   - name: Medical Intelligence and Robotic Cognition (MIRoC) Lab
   - name: Department of Mechanical Engineering
   - name: The University of Hong Kong
@@ -14,12 +14,12 @@ github: ezoixx130
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    I am a Research Associate in the Medical Intelligence and Robotic Cognition (MIRoC) Lab in the
-    Department of Mechanical Engineering at The University of Hong Kong, which I joined in September 2026.
+    I am a PhD student in the Department of Mechanical Engineering at The University of Hong Kong,
+    where I work in the Medical Intelligence and Robotic Cognition (MIRoC) Lab.
   </p>
   <p>
-    I graduated from Tsinghua University in July 2026 with a BEng in Computer Science
-    and Technology at the Institute for Interdisciplinary Information Sciences (IIIS), Yao Class.
+    I earned my BEng in Computer Science and Technology from Tsinghua University in July 2026.
+    I was a member of the Yao Class at the Institute for Interdisciplinary Information Sciences (IIIS).
   </p>
 
   <p>
@@ -27,11 +27,23 @@ short_bio: >-
   </p>
 
 education:
+  - name: The University of Hong Kong
+    logo: /assets/images/badges/hku.png
+    dept: Department of Mechanical Engineering
+    position: PhD Student
+    date: 2026 – Present
   - name: Tsinghua University
     logo: /assets/images/badges/tsinghua.png
     dept: Institute for Interdisciplinary Information Sciences (IIIS), Yao Class
     position: BEng in Computer Science and Technology
-    date: Aug. 2022 - Jul. 2026
+    date: Aug. 2022 – Jul. 2026
+
+experience:
+  - name: University of Washington
+    logo: /assets/images/badges/uw.png
+    dept: Paul G. Allen School of Computer Science &amp; Engineering
+    position: Research Intern (VISIT)
+    date: Apr. 2025 – Sep. 2025
 
 awards:
   - name: Literature and Art Scholarship, Tsinghua University
